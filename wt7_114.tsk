@@ -1,0 +1,32 @@
+<Task pev_start_window="0" pev_start_wait_time="0" fai_finish="0" finish_min_height_ref="AGL" finish_min_height="1100" start_max_height_ref="AGL" start_max_height="2800" start_max_speed="0" start_score_exit="1" start_requires_arm="1" aat_min_time="11700" type="AAT">
+	<Point type="Start">
+		<Waypoint altitude="1700" comment="" id="246" name="246Zachenschoeberl">
+			<Location latitude="47.4513" longitude="14.0808"/>
+		</Waypoint>
+		<ObservationZone length="20000" type="Line"/>
+	</Point>
+	<Point type="Area">
+		<Waypoint altitude="970" comment="" id="176" name="176Matrei">
+			<Location latitude="47.0014" longitude="12.5386"/>
+		</Waypoint>
+		<ObservationZone radius="45000" type="Cylinder"/>
+	</Point>
+	<Point type="Area">
+		<Waypoint altitude="846" comment="RAILWAYST" id="216" name="216Wald Abfschoberp">
+			<Location latitude="47.4508" longitude="14.6703"/>
+		</Waypoint>
+		<ObservationZone radius="25000" type="Cylinder"/>
+	</Point>
+	<Point type="Area">
+		<Waypoint altitude="710" comment="EmergField" id="33" name="033Altaussee See AL">
+			<Location latitude="47.6358" longitude="13.7689"/>
+		</Waypoint>
+		<ObservationZone radius="15000" type="Cylinder"/>
+	</Point>
+	<Point type="Finish">
+		<Waypoint altitude="1099" comment="" id="367" name="Z02Salzabruecke">
+			<Location latitude="47.4853" longitude="13.9731"/>
+		</Waypoint>
+		<ObservationZone radius="1500" type="Cylinder"/>
+	</Point>
+</Task>
